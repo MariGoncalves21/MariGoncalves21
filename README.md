@@ -57,23 +57,45 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 
 ---
 
-<h2 align="center">📈 Minha atividade</h2>
 
-<div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MariGoncalves21&amp;bg_color=0d1117&amp;color=c77dff&amp;line=9b59b6&amp;point=ffffff&amp;area=true&amp;hide_border=true&amp;custom_title=Minha%20jornada%20de%20contribui%C3%A7%C3%B5es"/>
+## 🛠️ Tech Stack
 
-</div>
+### Frontend
+
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![Tailwind](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwindcss)
+![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093?style=for-the-badge&logo=styled-components)
+
+
+### DevOps & Tools
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![Insomnia](https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&logo=insomnia)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
+
+---
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=MariGoncalves21&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MariGoncalves21&layout=donut&theme=tokyonight" />
+</p>
 
 ---
 
-<h2 align="center">🐍 Minha cobrinha de contribuições</h2>
+## 🟩 Calendário de Contribuições
 
-<div align="center">
+<p align="center">
+  <img src="https://ghchart.rshah.org/MariGoncalves21" alt="Gráfico de contribuições de Marileide" width="100%" />
+</p>
 
-<img width="100%" src="https://raw.githubusercontent.com/MariGoncalves21/MariGoncalves21/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha animada de contribuições"/>
-
-</div>
 
 ---
 
