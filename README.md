@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:7027A0,100:C77DFF&height=220&section=header&text=Marileide&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Bem-vinda%20ao%20meu%20universo%20dev!&descSize=17&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:16002B,50:7027A0,100:C77DFF&amp;height=220&amp;section=header&amp;text=Marileide&amp;fontSize=65&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Bem-vinda%20ao%20meu%20universo%20dev!&amp;descSize=17&amp;descAlignY=58&amp;animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+Marileide!+%F0%9F%92%9C;Estudante+de+Desenvolvimento+Web+%F0%9F%92%BB;Apaixonada+por+tecnologia+%E2%9C%A8;Transformando+ideias+em+c%C3%B3digo!"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=C77DFF&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Ol%C3%A1%2C+eu+sou+Marileide!+%F0%9F%92%9C;Estudante+de+Desenvolvimento+Web+%F0%9F%92%BB;Apaixonada+por+tecnologia+%E2%9C%A8;Transformando+ideias+em+c%C3%B3digo!"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=MariGoncalves21&label=VISITAS+AO+PERFIL&color=9B59B6&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=MariGoncalves21&amp;label=VISITAS+AO+PERFIL&amp;color=9B59B6&amp;style=for-the-badge"/>
 
 </div>
 
@@ -35,7 +35,7 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&amp;theme=dark"/>
 
 </div>
 
@@ -45,13 +45,13 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MariGoncalves21&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&border_radius=15"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MariGoncalves21&amp;show_icons=true&amp;theme=midnight-purple&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true&amp;border_radius=15"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MariGoncalves21&layout=compact&theme=midnight-purple&hide_border=true&border_radius=15"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MariGoncalves21&amp;layout=compact&amp;theme=midnight-purple&amp;hide_border=true&amp;border_radius=15"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=MariGoncalves21&theme=midnight-purple&hide_border=true&border_radius=15&locale=pt_BR"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=MariGoncalves21&amp;theme=midnight-purple&amp;hide_border=true&amp;border_radius=15&amp;locale=pt_BR"/>
 
 </div>
 
@@ -61,7 +61,7 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MariGoncalves21&bg_color=0d1117&color=c77dff&line=9b59b6&point=ffffff&area=true&hide_border=true&custom_title=Minha%20jornada%20de%20contribui%C3%A7%C3%B5es"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MariGoncalves21&amp;bg_color=0d1117&amp;color=c77dff&amp;line=9b59b6&amp;point=ffffff&amp;area=true&amp;hide_border=true&amp;custom_title=Minha%20jornada%20de%20contribui%C3%A7%C3%B5es"/>
 
 </div>
 
@@ -71,7 +71,7 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MariGoncalves21/MariGoncalves21/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha animada de contribuições"/>
+<img width="100%" src="https://raw.githubusercontent.com/MariGoncalves21/MariGoncalves21/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha animada de contribuições"/>
 
 </div>
 
@@ -83,7 +83,7 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 
 <img width="300" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif"/>
 
-### "Grandes projetos começam com pequenas linhas de código."
+<h3 align="center">"Grandes projetos começam com pequenas linhas de código."</h3>
 
 💜 Continue aprendendo. Continue criando. Continue evoluindo.
 
@@ -96,11 +96,11 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 <div align="center">
 
 <a href="https://github.com/MariGoncalves21">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:7027A0,100:C77DFF&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:16002B,50:7027A0,100:C77DFF&amp;height=120&amp;section=footer"/>
 
 </div>
