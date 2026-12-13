@@ -17,14 +17,13 @@
 
 <img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Olá! Sou **Marileide**, estudante de tecnologia e apaixonada pelo universo da programação.
+Olá! Sou **Marileide**, sou estudante de programação.
 
-Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end, explorando novas ferramentas e construindo projetos para colocar meus conhecimentos em prática.
+Estudante do curso de Front-end, pelo Programa Trilhas Inova Maranhão.
 
-- 🌷 Aprendendo um pouco mais a cada dia.
-- 💻 Explorando HTML, CSS e JavaScript.
-- 🚀 Construindo minha jornada na programação.
-- ✨ Transformando ideias em código.
+- 🌷 Construindo projetos
+- 💻 Linguagens utilizadas: HTML, CSS e JavaScript.
+- 🚀 Desenvolvedora junior em programação.
 - 💜 Sempre aberta a novos aprendizados.
 
 <br clear="right"/>
@@ -63,7 +62,7 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 
 <img width="300" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif"/>
 
-<h3 align="center">"Grandes projetos começam com pequenas linhas de código."</h3>
+<h3 align="center">" De acordo com um velho provérbio: “Nós começamos confusos, e terminamos confusos num nível mais elevado”. "</h3>
 
 💜 Continue aprendendo. Continue criando. Continue evoluindo.
 
