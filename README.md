@@ -17,9 +17,9 @@
 
 <img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Olá! Sou **Marileide**, sou estudante de programação.
+Olá! Sou **Marileide**, estudante de programação.
 
-Estudante do curso de Front-end, pelo Programa Trilhas Inova Maranhão.
+Cursando de Front-end, pelo Programa Trilhas Inova Maranhão.
 
 - 🌷 Construindo projetos
 - 💻 Linguagens utilizadas: HTML, CSS e JavaScript.
