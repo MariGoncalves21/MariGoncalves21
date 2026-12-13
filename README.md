@@ -19,7 +19,7 @@
 
 Olá! Sou **Marileide**, estudante de programação.
 
-Cursando de Front-end, pelo Programa Trilhas Inova Maranhão.
+Cursando Front-end, pelo Programa Trilhas Inova Maranhão.
 
 - 🌷 Construindo projetos
 - 💻 Linguagens utilizadas: HTML, CSS e JavaScript.
