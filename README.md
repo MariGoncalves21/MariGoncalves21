@@ -62,7 +62,7 @@ Estudante do curso de Front-end, pelo Programa Trilhas Inova Maranhão.
 
 <img width="300" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif"/>
 
-<h3 align="center">" De acordo com um velho provérbio: “Nós começamos confusos, e terminamos confusos num nível mais elevado”. "</h3>
+<h3 align="center">“Nós começamos confusos, e terminamos confusos num nível mais elevado”. "</h3>
 
 💜 Continue aprendendo. Continue criando. Continue evoluindo.
 
