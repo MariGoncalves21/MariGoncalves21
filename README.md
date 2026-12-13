@@ -56,14 +56,6 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 </div>
 
 ---
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=MariGoncalves21&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MariGoncalves21&layout=donut&theme=tokyonight" />
-</p>
-
----
 
 <h2 align="center">🌸 Um pouco de inspiração</h2>
 
