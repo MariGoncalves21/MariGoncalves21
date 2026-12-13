@@ -64,7 +64,6 @@ Estudante do curso de Front-end, pelo Programa Trilhas Inova Maranhão.
 
 <h3 align="center">“Nós começamos confusos, e terminamos confusos num nível mais elevado”. "</h3>
 
-💜 Continue aprendendo. Continue criando. Continue evoluindo.
 
 </div>
 
