@@ -65,15 +65,6 @@ Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento Front-end,
 
 ---
 
-## 🟩 Calendário de Contribuições
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/MariGoncalves21" alt="Gráfico de contribuições de Marileide" width="100%" />
-</p>
-
-
----
-
 <h2 align="center">🌸 Um pouco de inspiração</h2>
 
 <div align="center">
